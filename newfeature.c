@@ -1,6 +1,7 @@
 #include <stadio.h>
 
 void main(){
-	// need to print current working dir.
-	// please decvelop this function.
+	char pwd[1024];
+	getcwd(pwd, sizeof(pwd));
+	printf("%s\n",pwd);
 }
